@@ -1,0 +1,19 @@
+<div class="page">
+    <list class="prayer-list">
+        <list-item class="header-item" clickable="false">
+            <div class="header">
+                <text class="app-title">WatchPrayer</text>
+                <text class="app-subtitle">{{ prayers.length }} prayers</text>
+            </div>
+        </list-item>
+        <list-item for="{{ prayers }}" class="prayer-item" onclick="openPrayer({{ $idx }})">
+            <div class="prayer-row">
+                <text class="prayer-title">{{ $item.title }}</text>
+                <text class="prayer-meta">{{ $item.category }} · {{ $item.lines.length }} lines</text>
+            </div>
+        </list-item>
+        <list-item class="footer-item" onclick="openSettings">
+            <text class="footer-btn">Settings</text>
+        </list-item>
+    </list>
+</div>

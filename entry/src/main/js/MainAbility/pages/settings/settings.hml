@@ -1,0 +1,34 @@
+<div class="page" onswipe="onSwipe">
+    <list class="settings-list">
+        <list-item class="header-item" clickable="false">
+            <text class="header">Settings</text>
+        </list-item>
+        <list-item class="setting-item" onclick="cyclePace">
+            <div class="setting-row">
+                <text class="setting-name">Reading pace</text>
+                <text class="setting-value">{{ paceLabel }}</text>
+            </div>
+        </list-item>
+        <list-item class="setting-item" onclick="toggleHaptics">
+            <div class="setting-row">
+                <text class="setting-name">Haptic guidance</text>
+                <text class="setting-value">{{ haptics ? 'On' : 'Off' }}</text>
+            </div>
+        </list-item>
+        <list-item class="setting-item" onclick="toggleAudio">
+            <div class="setting-row">
+                <text class="setting-name">Audio narration</text>
+                <text class="setting-value">{{ audioNarration ? 'On' : 'Off' }}</text>
+            </div>
+        </list-item>
+        <list-item class="setting-item" onclick="cycleRepeat">
+            <div class="setting-row">
+                <text class="setting-name">Repeat prayer</text>
+                <text class="setting-value">{{ repeatCount }}×</text>
+            </div>
+        </list-item>
+        <list-item class="footer-item" clickable="false">
+            <text class="footer-note">Swipe right to go back</text>
+        </list-item>
+    </list>
+</div>

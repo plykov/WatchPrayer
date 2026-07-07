@@ -1,0 +1,70 @@
+.page {
+    width: 466px;
+    height: 466px;
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.settings-list {
+    width: 466px;
+    height: 466px;
+    flex-direction: column;
+}
+
+.header-item {
+    width: 466px;
+    height: 120px;
+}
+
+.header {
+    width: 466px;
+    height: 120px;
+    font-size: 36px;
+    color: #f0ead8;
+    text-align: center;
+}
+
+.setting-item {
+    width: 466px;
+    height: 104px;
+}
+
+.setting-row {
+    width: 340px;
+    height: 94px;
+    margin-left: 63px;
+    margin-right: 63px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #1a1a24;
+    border-radius: 47px;
+}
+
+.setting-name {
+    font-size: 26px;
+    color: #f0ead8;
+    text-align: center;
+}
+
+.setting-value {
+    font-size: 22px;
+    color: #ffc454;
+    text-align: center;
+    margin-top: 4px;
+}
+
+.footer-item {
+    width: 466px;
+    height: 130px;
+}
+
+.footer-note {
+    width: 466px;
+    height: 130px;
+    font-size: 20px;
+    color: #6b675c;
+    text-align: center;
+}

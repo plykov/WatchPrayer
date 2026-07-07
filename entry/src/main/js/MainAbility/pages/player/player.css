@@ -1,0 +1,89 @@
+.page {
+    width: 466px;
+    height: 466px;
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stack {
+    width: 466px;
+    height: 466px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    font-size: 34px;
+    color: #f0ead8;
+    text-align: center;
+    max-lines: 2;
+    text-overflow: ellipsis;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.meta {
+    font-size: 22px;
+    color: #8f8a7a;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.begin-btn {
+    width: 220px;
+    height: 74px;
+    margin-top: 28px;
+    font-size: 28px;
+    color: #000000;
+    background-color: #ffc454;
+    border-radius: 37px;
+}
+
+.hint {
+    font-size: 20px;
+    color: #6b675c;
+    text-align: center;
+    margin-top: 24px;
+}
+
+.progress {
+    font-size: 20px;
+    color: #8f8a7a;
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+.line {
+    text-align: center;
+    margin-left: 40px;
+    margin-right: 40px;
+    max-lines: 2;
+    text-overflow: ellipsis;
+}
+
+.prev-line {
+    font-size: 22px;
+    color: #55514a;
+    margin-bottom: 12px;
+}
+
+.current-line {
+    font-size: 30px;
+    color: #ffc454;
+    max-lines: 3;
+}
+
+.next-line {
+    font-size: 22px;
+    color: #55514a;
+    margin-top: 12px;
+}
+
+.amen {
+    font-size: 48px;
+    color: #ffc454;
+    text-align: center;
+}

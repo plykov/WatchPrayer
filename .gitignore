@@ -1,0 +1,14 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+/.clang-format
+/.clang-tidy
+**/.test
+/entry/node_modules
+/entry/oh_modules
+*.har
+*.hap
+.DS_Store

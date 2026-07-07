@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "WatchPrayer"
+    },
+    {
+      "name": "mainability_description",
+      "value": "Stores prayers and narrates them to guide the devotee."
+    }
+  ]
+}

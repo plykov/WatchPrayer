@@ -1,0 +1,26 @@
+<div class="page" onswipe="onSwipe">
+    <!-- Ready screen -->
+    <div class="stack" if="{{ phase === 'ready' }}">
+        <text class="title">{{ title }}</text>
+        <text class="meta">{{ lineCount }} lines · {{ paceLabel }}</text>
+        <input class="begin-btn" type="button" value="Begin" onclick="begin"></input>
+        <text class="hint">Swipe right to go back</text>
+    </div>
+
+    <!-- Narration screen -->
+    <div class="stack" if="{{ phase === 'playing' }}" onclick="togglePause">
+        <text class="progress">{{ progressText }}</text>
+        <text class="line prev-line">{{ prevLine }}</text>
+        <text class="line current-line">{{ currentLine }}</text>
+        <text class="line next-line">{{ nextLine }}</text>
+        <text class="hint">{{ paused ? 'Paused · tap to resume' : 'Tap to pause' }}</text>
+    </div>
+
+    <!-- Completion screen -->
+    <div class="stack" if="{{ phase === 'done' }}">
+        <text class="amen">Amen</text>
+        <text class="meta">{{ title }}</text>
+        <input class="begin-btn" type="button" value="Pray again" onclick="begin"></input>
+        <text class="hint" onclick="goBack">Back to prayers</text>
+    </div>
+</div>
