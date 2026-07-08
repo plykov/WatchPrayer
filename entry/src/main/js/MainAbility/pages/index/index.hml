@@ -1,0 +1,6 @@
+<stack class="page"
+       ontouchstart="handleTouchStart"
+       ontouchmove="handleTouchMove"
+       ontouchend="handleTouchEnd">
+    <canvas ref="board" class="board"></canvas>
+</stack>

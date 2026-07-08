@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "WatchPacman"
+    },
+    {
+      "name": "mainability_description",
+      "value": "PAC-MAN for the round watch face, steered by finger swipes anywhere on the screen."
+    }
+  ]
+}
